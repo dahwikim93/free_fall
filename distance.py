@@ -1,3 +1,5 @@
+# Free fall distance using formula: d = 0.5 * g * t^2
+
 gravity = 1.62
 time = 10
 
