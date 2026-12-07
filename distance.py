@@ -1,5 +1,3 @@
-# Distance that an object free falls during a given time
-
 gravity = 1.62
 time = 10
 
